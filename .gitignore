@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/
+*.sqlite3
+node_modules/
+dist/
+.DS_Store
+
+# Local dev logs from scripts/*.ps1
+scripts/logs/
